@@ -1,0 +1,37 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+---
+description: 
+globs: 
+alwaysApply: true
+---
+## Code Style Standards
+
+- **Formatting**: All code should be formatted with Prettier. Configuration is defined in `.prettierrc`.
+
+- **Naming Conventions**:
+  - Use `camelCase` for variables, functions, and methods
+  - Use `PascalCase` for classes, interfaces, types, and React components
+  - Use `UPPER_CASE` for constants
+  - Use `snake_case` for file names, except for React components which should use `PascalCase`
+
+- **File Structure**:
+  - Each file should have a single responsibility
+  - Limit file size to 300 lines where possible
+  - Group related functions/classes in the same directory
+
+- **Imports**:
+  - Sort imports alphabetically
+  - Group imports in the following order:
+    1. External dependencies
+    2. Internal modules (starting with @)
+    3. Relative imports
+  - No unused imports
+
+- **Error Handling**:
+  - Use the `Result<T>` pattern for error handling
+  - Avoid throwing exceptions where possible, prefer returning errors
+  - Always handle errors appropriately, no silent failures

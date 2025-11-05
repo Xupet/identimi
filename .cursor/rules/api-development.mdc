@@ -1,0 +1,17 @@
+---
+description: 
+globs: src/api/*
+alwaysApply: false
+---
+---
+description: 
+globs: apps/api/*
+alwaysApply: false
+---
+## API Development Standards
+
+- **API Documentation**:
+  - Use Swagger/OpenAPI for API documentation
+  - Document all endpoints with proper descriptions
+  - Include request/response schemas
+  - Do not modify API endpoint or schemas unless specifically told so. 
